@@ -1,0 +1,2 @@
+-keep class com.example.data.models.** { *; }
+-keepclassmembers class * extends androidx.room.RoomDatabase { <init>(); }

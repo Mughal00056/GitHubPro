@@ -1,0 +1,8 @@
+{
+  "name": "After Motion",
+  "description": "Multitrack mobile video editor with real-time OpenGL effects, cubic Bezier keyframes, chroma key, masking, audio studio, and Media3 MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
